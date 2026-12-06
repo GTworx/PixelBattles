@@ -221,6 +221,23 @@ export const FLAGS: Record<string, SpriteData> = {
     ],
     { b: BLUE, y: GOLD },
   ),
+  // Timur's emblem of three rings set in a triangle, which Clavijo saw on his
+  // seals and coins; the dark field is a reconstruction.
+  timurid: art(
+    [
+      'kkkkkkkkkkkkkkkk',
+      'kkkkkkkrrkkkkkkk',
+      'kkkkkkrkkrkkkkkk',
+      'kkkkkkrkkrkkkkkk',
+      'kkkkkkkrrkkkkkkk',
+      'kkkrrkkkkkkrrkkk',
+      'kkrkkrkkkkrkkrkk',
+      'kkrkkrkkkkrkkrkk',
+      'kkkrrkkkkkkrrkkk',
+      'kkkkkkkkkkkkkkkk',
+    ],
+    { k: '#1d1b22', r: '#d0312d' },
+  ),
   ottoman: art(
     [
       'rrrrrrrrrrrrrrrr',

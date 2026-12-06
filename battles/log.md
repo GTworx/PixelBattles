@@ -120,3 +120,19 @@ Rising Sun) and `allies-pacific` (US, UK, Republic of China and Australian flags
 added to `concepts/strategic-bombing`. Sources: twenty Wikipedia articles on the war and its campaigns;
 casualty totals are the articles' ranges, and the Philippines campaign of 1941–42 rests on the Pacific War
 article because its own page could not be fetched.
+
+## [2026-12-06] ingest | Battle of Ankara (1402)
+
+Added `battles/ankara` and `scenarios/ankara.json` from Celal Şengör's account of Emir Timur on _Teke Tek Bilim_
+(YouTube `b9CLwKlqw6U`, English auto-translated transcript), cross-checked against Wikipedia's Battle of Ankara.
+Schematic 48×30 map of the Çubuk plain: Ankara and its citadel in the south-west beside the captured Ottoman camp,
+the Çubuk creek with Timur's dam upstream, Çatal Tepe for the Ottoman centre, Timur's height in the south, and
+mountains to the east. Eight phases: the march in the heat, deployment, the Ottoman attack on a feigned retreat, the
+centre's wheel and the elephants, Süleyman's flight, the golden-lion flag, the defections and the Serbs' departure,
+and the last stand on Çatal Tepe. Because units cannot change sides, the Black Tatars and the Anatolian levies are
+`withdrawn` from the Ottoman side when the flag goes up and re-enter as Timurid units (`enterPhase: p7`) where they
+stood. The Ottoman order follows the video's reading of the Ottoman map (Lazarević beside the centre; Wikipedia puts
+him on the right); field command goes to Muhammad Sultan Mirza as the video says, with Wikipedia's wing commanders.
+New flag `timurid` (Timur's three rings on a dark field). New pages: `commanders/timur`, `bayezid-i`,
+`muhammad-sultan-mirza`, `suleyman-celebi`, `stefan-lazarevic`; `concepts/military-intelligence`. Ankara added to
+`concepts/feigned-retreat`, `encirclement`, `horse-archers`, `war-elephants` and `janissaries`.

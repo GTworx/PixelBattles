@@ -2,7 +2,7 @@
 type: concept
 slug: feigned-retreat
 name: Feigned retreat
-battles: [hastings, manzikert]
+battles: [hastings, manzikert, ankara]
 ---
 
 # Feigned retreat
@@ -19,8 +19,11 @@ At Hastings, William of Poitiers says the Normans used it twice; some historians
 
 - [[hastings]]: The Norman feigned flights thinned the housecarls and drew out levies.
 - [[manzikert]]: Seljuk horse archers repeatedly gave ground all afternoon to draw the Byzantine line apart before closing in at dusk.
+- [[ankara]]: The Timurid right gave way before Süleyman Çelebi's charge, and as the Ottomans pursued, Muhammad Sultan's centre wheeled into their flank (video account).
 
 ## Sources
 
 1. https://en.wikipedia.org/wiki/Battle_of_Hastings
 2. https://en.wikipedia.org/wiki/Battle_of_Manzikert
+3. https://en.wikipedia.org/wiki/Battle_of_Ankara
+4. https://www.youtube.com/watch?v=b9CLwKlqw6U

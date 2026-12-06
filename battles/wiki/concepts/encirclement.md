@@ -2,7 +2,7 @@
 type: concept
 slug: encirclement
 name: Encirclement (Kessel)
-battles: [stalingrad, world-war-i, world-war-ii]
+battles: [stalingrad, world-war-i, world-war-ii, ankara]
 ---
 
 # Encirclement (Kessel)
@@ -20,9 +20,12 @@ A ring is closed by two pincers meeting behind the enemy; the trapped army is th
 - [[stalingrad]]: see [[operation-uranus]], [[double-envelopment]], [[friedrich-paulus]] and [[erich-von-manstein]].
 - [[world-war-i]]: at Tannenberg (26–30 August 1914) [[paul-von-hindenburg]] and [[erich-ludendorff]] closed a ring round Samsonov's Russian 2nd Army and took about 92,000 prisoners; Kut (1915–16) is the reverse case, a besieged British-Indian division that relief could not reach.
 - [[world-war-ii]]: the Kiev pocket of 1941 (over half a million prisoners), Stalingrad (the 6th Army, 1942–43), the Falaise pocket (1944) and the Ruhr pocket (about 300,000 prisoners, 1945).
+- [[ankara]]: The Ottoman left, pursuing a feigned retreat, was caught when the Timurid centre turned into its flank; Bayezid's Janissaries were finally ringed on Çatal Tepe.
 
 ## Sources
 
 1. https://en.wikipedia.org/wiki/Battle_of_Stalingrad
 2. https://en.wikipedia.org/wiki/Operation_Uranus
 3. https://en.wikipedia.org/wiki/Battle_of_Tannenberg
+4. https://en.wikipedia.org/wiki/Battle_of_Ankara
+5. https://www.youtube.com/watch?v=b9CLwKlqw6U

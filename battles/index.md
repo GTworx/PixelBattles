@@ -5,7 +5,7 @@
 > Conventions: [SCHEMA.md](SCHEMA.md). History of changes: [log.md](log.md).
 > Raw source: [OldBatles1.md](OldBatles1.md) (immutable).
 
-## Battles (14)
+## Battles (15)
 
 | Battle                                                   | Date                                                                                      | Victor                            | Scenario                                             | Summary                                                                                                                                                                                                                                        |
 | -------------------------------------------------------- | ----------------------------------------------------------------------------------------- | --------------------------------- | ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -15,6 +15,7 @@
 | [Battle of Cannae](wiki/battles/cannae.md)               | 2 August 216 BCE                                                                          | Carthage                          | [cannae.json](scenarios/cannae.json)                 | On 2 August 216 BCE hannibal-barca, with perhaps 40,000–50,000 men, destroyed a Roman and allied army of about 80,000 on the plain of Apulia.                                                                                                  |
 | [Battle of Hastings](wiki/battles/hastings.md)           | 14 October 1066                                                                           | Normans                           | [hastings.json](scenarios/hastings.json)             | On Saturday 14 October 1066 William, Duke of Normandy, defeated King Harold II of England on the Senlac ridge, a few miles from Hastings.                                                                                                      |
 | [Battle of Manzikert](wiki/battles/manzikert.md)         | 26 August 1071                                                                            | Seljuk Empire                     | [manzikert.json](scenarios/manzikert.json)           | On 26 August 1071 the mobile Seljuk army of Sultan Alp Arslan destroyed the field army of the Byzantine emperor Romanos IV Diogenes near Manzikert in the Armenian borderlands.                                                                |
+| [Battle of Ankara](wiki/battles/ankara.md)               | 28 July 1402 (some sources give 20 July)                                                  | Timurid Empire                    | [ankara.json](scenarios/ankara.json)                 | On the Çubuk plain outside Ankara in July 1402, the all-cavalry army of timur destroyed the Ottoman army of Sultan bayezid-i.                                                                                                                  |
 | [Battle of Agincourt](wiki/battles/agincourt.md)         | 25 October 1415                                                                           | England                           | [agincourt.json](scenarios/agincourt.json)           | On St Crispin's Day, 25 October 1415, Henry V's small, sick and hungry English army, perhaps four-fifths of it longbowmen, destroyed a much larger French army in a narrow ploughed field between two woods.                                   |
 | [Fall of Constantinople](wiki/battles/constantinople.md) | 6 April - 29 May 1453                                                                     | Ottoman Empire                    | [constantinople.json](scenarios/constantinople.json) | After 53 days of siege, the 21-year-old Sultan Mehmed II took Constantinople on 29 May 1453 with a vast army, a fleet and the largest cannon yet used in war, ending the Byzantine Empire and the last vestige of the Roman state in the East. |
 | [Battle of Preveza](wiki/battles/preveza.md)             | 28 September 1538                                                                         | Ottoman Empire                    | [preveza.json](scenarios/preveza.json)               | On 28 September 1538 the Ottoman fleet of hayreddin-barbarossa, which had sheltered inside the Gulf of Arta, came out against the much larger armada of the Holy League (Venice, the Papacy, Habsburg Sp                                       |
@@ -24,7 +25,7 @@
 | [World War II in Europe](wiki/battles/world-war-ii.md)   | 1 September 1939 – 8 May 1945                                                             | Allies                            | [world-war-ii.json](scenarios/world-war-ii.json)     | The Second World War in Europe (1939–1945) set Nazi Germany and its allies (Fascist Italy until 1943, Romania, Hungary, Finland and others) against Poland, France and the British Empire from 1939, the                                       |
 | [Battle of Stalingrad](wiki/battles/stalingrad.md)       | 23 August 1942 – 2 February 1943                                                          | Soviet Union                      | [stalingrad.json](scenarios/stalingrad.json)         | Fought between 23 August 1942 and 2 February 1943, Stalingrad was the largest and deadliest urban battle in military history and the turning point of the war in Europe.                                                                       |
 
-## Commanders (76)
+## Commanders (81)
 
 - [Alan the Red](wiki/commanders/alan-the-red.md) — Brittany / Duchy of Normandy, dates not established in the sources consulted; battles: [[hastings]]
 - [Aleksei Brusilov](wiki/commanders/aleksei-brusilov.md) — Russian Empire; later the Soviet Red Army, 31 August 1853 – 17 March 1926; battles: [[world-war-i]]
@@ -34,6 +35,7 @@
 - [Andrey Yeryomenko](wiki/commanders/andrey-yeryomenko.md) — Soviet Union, 1892-1970; battles: [[stalingrad]], [[world-war-ii]]
 - [Andronikos Doukas](wiki/commanders/andronikos-doukas.md) — Byzantine Empire, died 14 October 1077; battles: [[manzikert]]
 - [Artaphernes (son of the satrap of Sardis)](wiki/commanders/artaphernes.md) — Achaemenid Empire (Persia), unknown; battles: [[marathon]]
+- [Bayezid I "Yıldırım" (the Thunderbolt)](wiki/commanders/bayezid-i.md) — Ottoman Empire, c. 1360 – 8 March 1403; battles: [[ankara]]
 - [Bernard Montgomery](wiki/commanders/bernard-montgomery.md) — United Kingdom, 17 November 1887 – 24 March 1976; battles: [[world-war-ii]]
 - [Bessus (Artaxerxes V)](wiki/commanders/bessus.md) — Achaemenid Empire, died 329 BCE; battles: [[gaugamela]]
 - [Callimachus of Aphidnae](wiki/commanders/callimachus.md) — Athens, died 490 BCE; battles: [[marathon]]
@@ -87,6 +89,7 @@
 - [Mehmed II "the Conqueror"](wiki/commanders/mehmed-ii.md) — Ottoman Empire, 1432-1481; battles: [[constantinople]]
 - [Michel Ney](wiki/commanders/michel-ney.md) — First French Empire, 1769-1815; battles: [[waterloo]]
 - [Miltiades the Younger](wiki/commanders/miltiades.md) — Athens, c. 550 - 489 BCE; battles: [[marathon]]
+- [Muhammad Sultan Mirza](wiki/commanders/muhammad-sultan-mirza.md) — Timurid Empire, 1375 – 13 March 1403; battles: [[ankara]]
 - [Mustafa Kemal (Atatürk)](wiki/commanders/mustafa-kemal.md) — Ottoman Empire; Turkish Grand National Assembly; Republic of Turkey, 1881 – 10 November 1938; battles: [[world-war-i]]
 - [Napoleon Bonaparte](wiki/commanders/napoleon-bonaparte.md) — First French Empire, 1769-1821; battles: [[waterloo]]
 - [Nikephoros Bryennios](wiki/commanders/nikephoros-bryennios.md) — Byzantine Empire, dates not established in the sources consulted; battles: [[manzikert]]
@@ -94,8 +97,11 @@
 - [Parmenion](wiki/commanders/parmenion.md) — Macedonia, died c. 330 BCE; battles: [[gaugamela]]
 - [Paul von Hindenburg](wiki/commanders/paul-von-hindenburg.md) — Kingdom of Prussia; German Empire; Weimar Republic, 2 October 1847 – 2 August 1934; battles: [[world-war-i]]
 - [Romanos IV Diogenes](wiki/commanders/romanos-iv-diogenes.md) — Byzantine Empire, c. 1030 - 4 August 1072; battles: [[manzikert]]
+- [Stefan Lazarević](wiki/commanders/stefan-lazarevic.md) — Moravian Serbia (Ottoman vassal), c. 1377 – 19 July 1427; battles: [[ankara]]
+- [Süleyman Çelebi (Emir Süleyman)](wiki/commanders/suleyman-celebi.md) — Ottoman Empire, c. 1377 – 1411; battles: [[ankara]]
 - [Theodore Alyates](wiki/commanders/theodore-alyates.md) — Byzantine Empire, dates not established in the sources consulted; battles: [[manzikert]]
 - [Sir Thomas Erpingham](wiki/commanders/thomas-erpingham.md) — Kingdom of England, dates not verified; battles: [[agincourt]]
+- [Emir Timur (Tamerlane)](wiki/commanders/timur.md) — Timurid Empire, 1335/1336 – February 1405; battles: [[ankara]]
 - [Tomoyuki Yamashita](wiki/commanders/tomoyuki-yamashita.md) — Empire of Japan, 8 November 1885 – 23 February 1946; battles: [[pacific-war]]
 - [Vasily Chuikov](wiki/commanders/vasily-chuikov.md) — Soviet Union, 1900-1982; battles: [[stalingrad]], [[world-war-ii]]
 - [William Slim](wiki/commanders/william-slim.md) — United Kingdom (British Indian Army), 6 August 1891 – 14 December 1970; battles: [[pacific-war]]
@@ -103,7 +109,7 @@
 - [Xerxes I](wiki/commanders/xerxes-i.md) — Achaemenid Empire (Persia), c. 518 - 465 BCE; battles: [[thermopylae]]
 - [Zaganos Pasha](wiki/commanders/zaganos-pasha.md) — Ottoman Empire, dates not verified; battles: [[constantinople]]
 
-## Concepts (42)
+## Concepts (43)
 
 - [Blitzkrieg](wiki/concepts/blitzkrieg.md) — "Lightning war": the popular name for the German armoured campaigns of 1939–41, in which concentrated tanks, motorised infantry and aircraft broke through at a chosen point and drove deep before the enemy could react. Battles: [[world-war-ii]]
 - [Carrier warfare](wiki/concepts/carrier-warfare.md) — Naval warfare in which aircraft flown from carriers, rather than the guns of battleships, decide the battle, often between fleets that never see each other. Battles: [[pacific-war]]
@@ -112,25 +118,26 @@
 - [Defensive terrain and funnelling](wiki/concepts/defensive-terrain.md) — Choosing ground that forces a larger enemy onto a narrow front and denies flank manoeuvre. Battles: [[agincourt]]
 - [Defile defence](wiki/concepts/defile-defence.md) — Holding a narrow pass so that a numerically superior enemy can only attack on a front as wide as the pass. Battles: [[thermopylae]]
 - [Double envelopment](wiki/concepts/double-envelopment.md) — A manoeuvre in which both wings of an army turn inward to attack the enemy's centre or rear, trapping it from two sides. Battles: [[marathon]], [[stalingrad]], [[cannae]]
-- [Encirclement (Kessel)](wiki/concepts/encirclement.md) — Cutting an army off from its supply and escape routes by closing a ring around it (German: _Kessel_, "cauldron"), then reducing the pocket. Battles: [[stalingrad]], [[world-war-i]], [[world-war-ii]]
+- [Encirclement (Kessel)](wiki/concepts/encirclement.md) — Cutting an army off from its supply and escape routes by closing a ring around it (German: _Kessel_, "cauldron"), then reducing the pocket. Battles: [[stalingrad]], [[world-war-i]], [[world-war-ii]], [[ankara]]
 - [English longbow](wiki/concepts/english-longbow.md) — A tall self-bow of yew, drawn by trained archers to shoot heavy arrows at a high rate of fire. Battles: [[agincourt]]
-- [Feigned retreat](wiki/concepts/feigned-retreat.md) — A tactic in which troops pretend to flee to draw the enemy out of formation, then turn on them. Battles: [[hastings]], [[manzikert]]
+- [Feigned retreat](wiki/concepts/feigned-retreat.md) — A tactic in which troops pretend to flee to draw the enemy out of formation, then turn on them. Battles: [[hastings]], [[manzikert]], [[ankara]]
 - [Galley warfare](wiki/concepts/galley-warfare.md) — Naval warfare with galleys: long, low warships driven mainly by oars, which dominated the Mediterranean until the late sixteenth century. Battles: [[preveza]]
 - [Gunpowder siege artillery](wiki/concepts/gunpowder-siege-artillery.md) — Cannon and bombards used to batter fortifications. Battles: [[constantinople]]
 - [Heavy cavalry](wiki/concepts/heavy-cavalry.md) — Mounted, armoured shock troops who fought with lance and sword. Battles: [[hastings]], [[waterloo]]
 - [Hoplite](wiki/concepts/hoplite.md) — A citizen-soldier of an ancient Greek city-state, armed with a long thrusting spear (dory), a short sword, a large round shield (hoplon), a bronze helmet, breastplate and greaves. Battles: [[marathon]], [[thermopylae]]
 - [Hoplite phalanx](wiki/concepts/hoplite-phalanx.md) — The close-order formation of Greek hoplite spearmen, shield to shield in ranks eight deep or so, that dominated Greek warfare from roughly the 7th century BCE. Battles: [[marathon]], [[thermopylae]], [[gaugamela]]
-- [Horse archers](wiki/concepts/horse-archers.md) — Mounted bowmen who shoot from the saddle, skirmishing at range and avoiding close combat until the enemy is disordered. Battles: [[manzikert]]
+- [Horse archers](wiki/concepts/horse-archers.md) — Mounted bowmen who shoot from the saddle, skirmishing at range and avoiding close combat until the enemy is disordered. Battles: [[manzikert]], [[ankara]]
 - [Housecarls](wiki/concepts/housecarls.md) — Paid, full-time household soldiers (Old Norse husk-arl, "house man") introduced to England by Svein Forkbeard and Cnut. Battles: [[hastings]]
 - [The Immortals](wiki/concepts/immortals.md) — The elite Persian infantry corps of 10,000, so called because any fallen member was at once replaced so that the strength never dropped. Battles: [[thermopylae]], [[gaugamela]]
 - [Imperial Guard](wiki/concepts/imperial-guard.md) — Napoleon's elite household troops, organized into the Old, Middle and Young Guard, with their own infantry, cavalry and artillery; the army's strategic reserve. Battles: [[waterloo]]
 - [Infantry square](wiki/concepts/infantry-square.md) — A hollow rectangular formation in which infantry face outward on all four sides, with bayonets fixed, to defeat cavalry attacking from any direction. Battles: [[waterloo]]
 - [Infiltration tactics (storm troops)](wiki/concepts/infiltration-tactics.md) — Attacking a trench system with small, heavily armed assault groups that bypass strongpoints and push deep into the defences, leaving the strongpoints to follow-on troops, instead of advancing in waves on a broad front. Battles: [[world-war-i]]
-- [Janissaries](wiki/concepts/janissaries.md) — The Ottoman sultan's elite standing infantry. Battles: [[constantinople]], [[preveza]]
+- [Janissaries](wiki/concepts/janissaries.md) — The Ottoman sultan's elite standing infantry. Battles: [[constantinople]], [[preveza]], [[ankara]]
 - [Kamikaze](wiki/concepts/kamikaze.md) — Japanese suicide attacks, mostly by aircraft deliberately crashed into Allied ships, from October 1944 to the end of the war. Battles: [[pacific-war]]
 - [Leapfrogging (island hopping)](wiki/concepts/leapfrogging.md) — The Allied amphibious strategy in the Pacific of bypassing heavily held islands and leaving their garrisons cut off from supply, instead of capturing every island in turn. Battles: [[pacific-war]]
 - [Macedonian phalanx](wiki/concepts/macedonian-phalanx.md) — The infantry formation of Philip II and alexander-the-great: pezhetairoi ("foot companions") carrying the sarissa, a pike of some four to six metres, with a small shield slung from the neck. Battles: [[gaugamela]]
 - [Men-at-arms](wiki/concepts/men-at-arms.md) — Armoured professional or noble heavy fighters, mounted or dismounted, the core of a medieval army. Battles: [[agincourt]]
+- [Military intelligence and prearranged defection](wiki/concepts/military-intelligence.md) — Learning the ground, the supplies and the loyalties of the enemy before a campaign, and using what is learnt in battle, for example by arranging in advance for enemy contingents to change sides on a signal. Battles: [[ankara]]
 - [Napoleonic artillery](wiki/concepts/napoleonic-artillery.md) — Smoothbore muzzle-loading guns and howitzers firing round shot, canister and shell, grouped in batteries; at Waterloo the French massed about 80 guns in a "grande batterie". Battles: [[waterloo]]
 - [Numidian cavalry](wiki/concepts/numidian-cavalry.md) — Light horsemen from North Africa, riding small horses without saddle or bridle, armed with javelins, and renowned for speed, harassment and pursuit. Battles: [[cannae]]
 - [Operation Uranus](wiki/concepts/operation-uranus.md) — The Soviet strategic counteroffensive of 19-23 November 1942 that encircled the German 6th Army at Stalingrad. Battles: [[stalingrad]], [[world-war-ii]]
@@ -146,4 +153,4 @@
 - [Trench warfare](wiki/concepts/trench-warfare.md) — Fighting from lines of dug-in, connected trenches protected by barbed wire, machine guns and artillery, in which the defender holds a large advantage over an attacker crossing open ground. Battles: [[world-war-i]]
 - [Urban warfare](wiki/concepts/urban-warfare.md) — Combat in towns and cities, where buildings, rubble and cellars restrict movement, limit visibility and neutralize long-range fire and armour. Battles: [[stalingrad]], [[world-war-ii]]
 - [Varangian Guard](wiki/concepts/varangian-guard.md) — An elite unit of the Byzantine army from about the 10th to the 14th century, serving as the emperors' personal bodyguard. Battles: [[manzikert]]
-- [War elephants](wiki/concepts/war-elephants.md) — Elephants trained to carry troops or charge in battle, used by Indian armies and adopted by Persians and later Hellenistic and Carthaginian forces. Battles: [[gaugamela]]
+- [War elephants](wiki/concepts/war-elephants.md) — Elephants trained to carry troops or charge in battle, used by Indian armies and adopted by Persians and later Hellenistic and Carthaginian forces. Battles: [[gaugamela]], [[ankara]]

@@ -1,0 +1,856 @@
+{
+  "id": "ankara",
+  "title": "Battle of Ankara",
+  "year": "1402",
+  "date": "28 July 1402 (some sources: 20 July)",
+  "location": "Çubuk plain, north-east of Ankara, Anatolia",
+  "wiki": "wiki/battles/ankara.md",
+  "summary": "Timur drew Sultan Bayezid I's largely infantry army on a long chase through the summer heat, then took its camp and water at Ankara. On the Çubuk plain a feigned retreat, armoured war elephants and a prearranged defection of the Black Tatars and Anatolian levies broke the Ottomans; the Janissaries fought to the end around Bayezid, who was captured.",
+  "map": {
+    "cols": 48,
+    "rows": 30,
+    "scale": "1 tile ≈ 500 m (schematic)",
+    "north": "up",
+    "terrain": [
+      "MMMMMMMMM^^^.........................~,ccc,,....",
+      "MMMMMMMM^^^.........................~.,ccc,,....",
+      "MMMMMMM^^^..........................~.,:,,,,....",
+      "MMMMMM^^^..........................ssss:,,,,....",
+      "MMMMM^^^...........................~s.:.....^^MM",
+      "MMMM^^^...........................~..:......^^MM",
+      "...................^^^^^^^^.....~..:........^^MM",
+      "..................^^^^^^^^^^...~..:........^^MMM",
+      "..................^^^^^^^^^^..~..:.........^^MMM",
+      "^^^^...............^^^^^^^^..~..:..........^^MMM",
+      "^^^.........................~..:...........^^MMM",
+      "^^^........................~..:............^^MMM",
+      "^^^^..........bbbbbbbbbbb~bb:bbbbbbb.......^^MMM",
+      "^^^...........bbbbbbbbbb~bb:bbbbbbbb.......^^MMM",
+      "^^^...........bbbbbbbbb~bb:bbbbbbbbb.......^^MMM",
+      "^^^^..........bbbbbbbb~bb:bbbbbbbbbb.......^^MMM",
+      "^^^...........bbbbbbb~bb:bbbbbbbbbbb.......^^MMM",
+      "^^^...........bbbbb~bb:bbbbbbbbbbbbb.......^^MMM",
+      "^^^^..........bbbb~bb:bbbbbbbbbbbbbb........^^MM",
+      "^^^..............~..:.......................^^MM",
+      ",,,,,,,,,,,,,,,,~..:........................^^MM",
+      ",,,,,,,,,,,,,,,~..:.........................^^MM",
+      ",,,,,,,,,,,,,,~,.:..............................",
+      ",,,,,,,,,,,,~,,:................................",
+      ",,cccccccc,~,,:,....^^^^^^^^^...................",
+      ",,cc#####c~,,,,,....^^^^^^^^^...................",
+      ",,cc#cccgc,,,,,,....^^^^^^^^^...................",
+      ",,cc#ccc#c,,,,,,....^^^^^^^^^...................",
+      ",,cc#####c,,,,,,................................",
+      ",,cccccccc,,,,,,................................"
+    ],
+    "labels": [
+      {
+        "text": "Çubuk",
+        "col": 39,
+        "row": 0
+      },
+      {
+        "text": "Timur's dam",
+        "col": 32,
+        "row": 3
+      },
+      {
+        "text": "Çubuk Creek (run low by the dam)",
+        "col": 27,
+        "row": 11
+      },
+      {
+        "text": "Çatal Tepe",
+        "col": 20,
+        "row": 6
+      },
+      {
+        "text": "Çubuk plain (Esenboğa)",
+        "col": 15,
+        "row": 15
+      },
+      {
+        "text": "Timur's height",
+        "col": 21,
+        "row": 27
+      },
+      {
+        "text": "Ankara",
+        "col": 2,
+        "row": 23
+      },
+      {
+        "text": "Timurid camp (the Ottomans' old camp)",
+        "col": 10,
+        "row": 28
+      },
+      {
+        "text": "Mountains",
+        "col": 44,
+        "row": 10
+      }
+    ]
+  },
+  "sides": [
+    {
+      "id": "A",
+      "name": "Timurid Empire",
+      "commander": "Timur (field command: Muhammad Sultan Mirza)",
+      "color": "#2a9d8f",
+      "flag": "timurid"
+    },
+    {
+      "id": "B",
+      "name": "Ottoman Empire",
+      "commander": "Sultan Bayezid I",
+      "color": "#c0392b",
+      "flag": "ottoman"
+    }
+  ],
+  "victor": "A",
+  "units": [
+    {
+      "id": "tim-left",
+      "side": "A",
+      "name": "Timurid left wing (Shah Rukh)",
+      "type": "horse_archers",
+      "strength": 27000,
+      "col": 12,
+      "row": 20,
+      "facing": "up",
+      "morale": 80,
+      "commander": "Shah Rukh"
+    },
+    {
+      "id": "tim-beys",
+      "side": "A",
+      "name": "Exiled Anatolian beys and their retinues",
+      "type": "cavalry",
+      "strength": 3000,
+      "col": 9,
+      "row": 22,
+      "facing": "up",
+      "morale": 75
+    },
+    {
+      "id": "tim-vanguard",
+      "side": "A",
+      "name": "Centre and vanguard (Muhammad Sultan Mirza, 19)",
+      "type": "heavy_cavalry",
+      "strength": 20000,
+      "col": 24,
+      "row": 20,
+      "facing": "up",
+      "morale": 85,
+      "commander": "Muhammad Sultan Mirza"
+    },
+    {
+      "id": "tim-elephants",
+      "side": "A",
+      "name": "Indian war elephants with towers of grenade-throwers",
+      "type": "elephants",
+      "strength": 32,
+      "col": 24,
+      "row": 18,
+      "facing": "up",
+      "morale": 80
+    },
+    {
+      "id": "tim-right",
+      "side": "A",
+      "name": "Timurid right wing (Miran Shah)",
+      "type": "horse_archers",
+      "strength": 27000,
+      "col": 35,
+      "row": 20,
+      "facing": "up",
+      "morale": 80,
+      "commander": "Miran Shah"
+    },
+    {
+      "id": "tim-reserve",
+      "side": "A",
+      "name": "Timur's 40 reserve regiments on the height",
+      "type": "heavy_cavalry",
+      "strength": 40000,
+      "col": 24,
+      "row": 25,
+      "facing": "up",
+      "morale": 90,
+      "commander": "Timur"
+    },
+    {
+      "id": "tim-tatars",
+      "side": "A",
+      "name": "Black Tatars, turned at the golden-lion flag",
+      "type": "horse_archers",
+      "strength": 12000,
+      "col": 23,
+      "row": 5,
+      "facing": "up",
+      "morale": 70,
+      "enterPhase": "p7"
+    },
+    {
+      "id": "tim-anatolians",
+      "side": "A",
+      "name": "Anatolian sipahis gone over to their old beys",
+      "type": "cavalry",
+      "strength": 9000,
+      "col": 12,
+      "row": 15,
+      "facing": "up",
+      "morale": 60,
+      "enterPhase": "p7"
+    },
+    {
+      "id": "ott-right",
+      "side": "B",
+      "name": "Right wing (Murad Pasha, Kara Timurtaş Pasha, Hasan Ağa)",
+      "type": "cavalry",
+      "strength": 7000,
+      "col": 11,
+      "row": 4,
+      "facing": "down",
+      "morale": 60
+    },
+    {
+      "id": "ott-anatolia",
+      "side": "B",
+      "name": "Anatolian provincial troops (Mustafa Çelebi)",
+      "type": "cavalry",
+      "strength": 13000,
+      "col": 16,
+      "row": 4,
+      "facing": "down",
+      "morale": 50,
+      "commander": "Mustafa Çelebi"
+    },
+    {
+      "id": "ott-azaps",
+      "side": "B",
+      "name": "Azaps — the centre's foot levies",
+      "type": "light_infantry",
+      "strength": 8000,
+      "col": 23,
+      "row": 4,
+      "facing": "down",
+      "morale": 55
+    },
+    {
+      "id": "ott-janissaries",
+      "side": "B",
+      "name": "Bayezid's Janissaries",
+      "type": "heavy_infantry",
+      "strength": 10000,
+      "col": 23,
+      "row": 2,
+      "facing": "down",
+      "morale": 85,
+      "commander": "Bayezid I"
+    },
+    {
+      "id": "ott-household",
+      "side": "B",
+      "name": "Sultan's household cavalry",
+      "type": "heavy_cavalry",
+      "strength": 4000,
+      "col": 20,
+      "row": 2,
+      "facing": "down",
+      "morale": 75
+    },
+    {
+      "id": "ott-serbs",
+      "side": "B",
+      "name": "Serbian knights (Stefan Lazarević) and İsa Çelebi's Rumelians",
+      "type": "heavy_cavalry",
+      "strength": 6000,
+      "col": 29,
+      "row": 4,
+      "facing": "down",
+      "morale": 80,
+      "commander": "Stefan Lazarević"
+    },
+    {
+      "id": "ott-left",
+      "side": "B",
+      "name": "Left wing: Süleyman Çelebi's Rumelian sipahis (Evrenos, Saruca)",
+      "type": "cavalry",
+      "strength": 15000,
+      "col": 33,
+      "row": 4,
+      "facing": "down",
+      "morale": 70,
+      "commander": "Süleyman Çelebi"
+    },
+    {
+      "id": "ott-tatars",
+      "side": "B",
+      "name": "Black Tatars (reserve)",
+      "type": "horse_archers",
+      "strength": 12000,
+      "col": 23,
+      "row": 0,
+      "facing": "down",
+      "morale": 45
+    },
+    {
+      "id": "ott-mehmed",
+      "side": "B",
+      "name": "Rearguard (Mehmed Çelebi)",
+      "type": "cavalry",
+      "strength": 4000,
+      "col": 29,
+      "row": 1,
+      "facing": "down",
+      "morale": 60,
+      "commander": "Mehmed Çelebi"
+    }
+  ],
+  "phases": [
+    {
+      "id": "p1",
+      "title": "The march in the July heat",
+      "time": "28 July 1402, morning",
+      "durationSec": 9,
+      "narration": "Timur has led Bayezid on a planned chase — Erzincan, Kayseri, Kırşehir — with an all-cavalry army, while 80% of the Ottoman army marches on foot in the July heat. He slips round behind them, camps in the Ottoman camp at Ankara, and dams or poisons the water: the Çubuk creek is turned into a reservoir upstream. The thirsty Ottomans come down the valley from the north.",
+      "orders": [
+        {
+          "unit": "ott-right",
+          "action": "move",
+          "to": [
+            11,
+            9
+          ]
+        },
+        {
+          "unit": "ott-anatolia",
+          "action": "move",
+          "to": [
+            16,
+            9
+          ]
+        },
+        {
+          "unit": "ott-azaps",
+          "action": "move",
+          "to": [
+            23,
+            11
+          ]
+        },
+        {
+          "unit": "ott-janissaries",
+          "action": "move",
+          "to": [
+            23,
+            8
+          ]
+        },
+        {
+          "unit": "ott-household",
+          "action": "move",
+          "to": [
+            20,
+            7
+          ]
+        },
+        {
+          "unit": "ott-serbs",
+          "action": "move",
+          "to": [
+            29,
+            9
+          ]
+        },
+        {
+          "unit": "ott-left",
+          "action": "move",
+          "to": [
+            34,
+            10
+          ]
+        },
+        {
+          "unit": "ott-tatars",
+          "action": "move",
+          "to": [
+            23,
+            4
+          ]
+        },
+        {
+          "unit": "ott-mehmed",
+          "action": "move",
+          "to": [
+            29,
+            4
+          ]
+        },
+        {
+          "unit": "tim-left",
+          "action": "hold"
+        },
+        {
+          "unit": "tim-vanguard",
+          "action": "hold"
+        },
+        {
+          "unit": "tim-right",
+          "action": "hold"
+        },
+        {
+          "unit": "tim-reserve",
+          "action": "hold"
+        }
+      ],
+      "outcomes": [
+        {
+          "unit": "ott-azaps",
+          "morale": 45
+        },
+        {
+          "unit": "ott-anatolia",
+          "morale": 40
+        },
+        {
+          "unit": "ott-right",
+          "morale": 50
+        },
+        {
+          "unit": "ott-left",
+          "morale": 62
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Deployment on the Çubuk plain",
+      "time": "morning",
+      "durationSec": 8,
+      "narration": "On the plain where Esenboğa airport stands today the armies form up. Bayezid holds the centre on Çatal Tepe with his Janissaries, azaps and household horse; Süleyman Çelebi has the left, İsa Çelebi and Stefan Lazarević's Serbs the left-centre, Mustafa Çelebi's Anatolian troops the right-centre, and Murad Pasha the far right, with the Black Tatars behind. Timur does not fight in person: he watches from a height with 40 reserve regiments and gives command to his 19-year-old grandson Muhammad Sultan. The elephants he brought from India walk out in front.",
+      "orders": [
+        {
+          "unit": "tim-elephants",
+          "action": "move",
+          "to": [
+            24,
+            16
+          ]
+        },
+        {
+          "unit": "tim-vanguard",
+          "action": "move",
+          "to": [
+            24,
+            19
+          ]
+        },
+        {
+          "unit": "tim-left",
+          "action": "move",
+          "to": [
+            13,
+            19
+          ]
+        },
+        {
+          "unit": "tim-right",
+          "action": "move",
+          "to": [
+            34,
+            19
+          ]
+        },
+        {
+          "unit": "tim-reserve",
+          "action": "hold"
+        },
+        {
+          "unit": "ott-janissaries",
+          "action": "hold"
+        },
+        {
+          "unit": "ott-tatars",
+          "action": "hold"
+        }
+      ],
+      "outcomes": []
+    },
+    {
+      "id": "p3",
+      "title": "The Ottoman attack",
+      "time": "late morning",
+      "durationSec": 10,
+      "narration": "The Ottomans open the battle. Süleyman's Rumelian horse charge the Timurid right and swarms of arrows meet them. The Timurid right begins to give way, and the Ottomans are overjoyed, thinking they are turning Timur's flank. It is a feigned retreat.",
+      "orders": [
+        {
+          "unit": "ott-left",
+          "action": "charge",
+          "target": "tim-right"
+        },
+        {
+          "unit": "ott-serbs",
+          "action": "attack",
+          "target": "tim-vanguard"
+        },
+        {
+          "unit": "ott-azaps",
+          "action": "attack",
+          "target": "tim-elephants"
+        },
+        {
+          "unit": "tim-right",
+          "action": "retreat",
+          "to": [
+            37,
+            24
+          ]
+        },
+        {
+          "unit": "tim-left",
+          "action": "bombard",
+          "target": "ott-anatolia"
+        },
+        {
+          "unit": "tim-vanguard",
+          "action": "bombard",
+          "target": "ott-azaps"
+        }
+      ],
+      "outcomes": [
+        {
+          "unit": "ott-left",
+          "strength": 13000,
+          "morale": 68
+        },
+        {
+          "unit": "tim-right",
+          "strength": 25500,
+          "morale": 78
+        },
+        {
+          "unit": "ott-azaps",
+          "strength": 6800,
+          "morale": 40
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "title": "The centre wheels and the elephants go in",
+      "time": "midday",
+      "durationSec": 10,
+      "narration": "Suddenly Muhammad Sultan's centre turns sideways into the pursuing Ottoman left: the hunters are caught in the ring. Timur uses the elephants as tanks — little towers on their backs carry men throwing explosive grenades. The Ottoman horses, which have never seen an elephant, scatter.",
+      "orders": [
+        {
+          "unit": "tim-vanguard",
+          "action": "flank",
+          "target": "ott-left",
+          "to": [
+            31,
+            15
+          ]
+        },
+        {
+          "unit": "tim-elephants",
+          "action": "charge",
+          "target": "ott-left"
+        },
+        {
+          "unit": "tim-right",
+          "action": "attack",
+          "target": "ott-left"
+        },
+        {
+          "unit": "ott-serbs",
+          "action": "attack",
+          "target": "tim-vanguard"
+        },
+        {
+          "unit": "tim-left",
+          "action": "bombard",
+          "target": "ott-anatolia"
+        }
+      ],
+      "outcomes": [
+        {
+          "unit": "ott-left",
+          "strength": 9000,
+          "morale": 25
+        },
+        {
+          "unit": "ott-azaps",
+          "strength": 5500,
+          "morale": 30
+        },
+        {
+          "unit": "tim-vanguard",
+          "strength": 18800
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "title": "Süleyman bolts",
+      "time": "early afternoon",
+      "durationSec": 8,
+      "narration": "Süleyman Çelebi is the first to see the day going south, and he bolts for Rumelia, taking the vizier Çandarlı Ali Pasha with him. The elephants and the Timurid right turn on the Serbs.",
+      "orders": [
+        {
+          "unit": "ott-left",
+          "action": "retreat",
+          "to": [
+            38,
+            1
+          ]
+        },
+        {
+          "unit": "tim-elephants",
+          "action": "charge",
+          "target": "ott-serbs"
+        },
+        {
+          "unit": "tim-right",
+          "action": "attack",
+          "target": "ott-serbs"
+        },
+        {
+          "unit": "tim-vanguard",
+          "action": "attack",
+          "target": "ott-azaps"
+        }
+      ],
+      "outcomes": [
+        {
+          "unit": "ott-left",
+          "strength": 7500,
+          "status": "withdrawn"
+        },
+        {
+          "unit": "ott-serbs",
+          "strength": 5000,
+          "morale": 70
+        },
+        {
+          "unit": "ott-azaps",
+          "strength": 4000,
+          "morale": 20
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "title": "The golden-lion flag",
+      "time": "afternoon",
+      "durationSec": 9,
+      "narration": "Timur asks his spymaster where the promised traitors are. 'Raise the flag,' he is told — the signal agreed beforehand with the Black Tatars. A flag with a golden lion goes up. The Tatars in Bayezid's rear turn round, and the Anatolian provincial troops, seeing their own dispossessed lords standing with Timur, cross over to them.",
+      "orders": [
+        {
+          "unit": "ott-tatars",
+          "action": "move",
+          "to": [
+            23,
+            5
+          ]
+        },
+        {
+          "unit": "ott-anatolia",
+          "action": "move",
+          "to": [
+            12,
+            15
+          ]
+        },
+        {
+          "unit": "tim-left",
+          "action": "attack",
+          "target": "ott-right"
+        },
+        {
+          "unit": "tim-vanguard",
+          "action": "attack",
+          "target": "ott-azaps"
+        }
+      ],
+      "outcomes": [
+        {
+          "unit": "ott-tatars",
+          "status": "withdrawn"
+        },
+        {
+          "unit": "ott-anatolia",
+          "status": "withdrawn"
+        },
+        {
+          "unit": "ott-azaps",
+          "strength": 2000,
+          "status": "routed"
+        },
+        {
+          "unit": "ott-right",
+          "strength": 5500,
+          "morale": 30
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "title": "Shot from behind",
+      "time": "late afternoon",
+      "durationSec": 10,
+      "narration": "The Black Tatars loose arrows into the Ottoman centre from behind while the Anatolians ride with Timur's left. Stefan Lazarević's black-armoured Serbs cut through the Timurid ranks again and again and urge Bayezid to flee to Rumelia; he refuses and sends Lazarević to fetch the heads of his fleeing sons. Lazarević leaves too. Mehmed Çelebi escapes east, and the right wing breaks.",
+      "orders": [
+        {
+          "unit": "tim-tatars",
+          "action": "bombard",
+          "target": "ott-janissaries"
+        },
+        {
+          "unit": "tim-anatolians",
+          "action": "attack",
+          "target": "ott-right"
+        },
+        {
+          "unit": "tim-left",
+          "action": "attack",
+          "target": "ott-right"
+        },
+        {
+          "unit": "ott-serbs",
+          "action": "retreat",
+          "to": [
+            34,
+            0
+          ]
+        },
+        {
+          "unit": "ott-mehmed",
+          "action": "retreat",
+          "to": [
+            42,
+            2
+          ]
+        },
+        {
+          "unit": "tim-vanguard",
+          "action": "attack",
+          "target": "ott-household"
+        },
+        {
+          "unit": "tim-right",
+          "action": "attack",
+          "target": "ott-janissaries"
+        }
+      ],
+      "outcomes": [
+        {
+          "unit": "ott-serbs",
+          "strength": 3500,
+          "status": "withdrawn"
+        },
+        {
+          "unit": "ott-mehmed",
+          "strength": 3800,
+          "status": "withdrawn"
+        },
+        {
+          "unit": "ott-right",
+          "strength": 2500,
+          "status": "routed"
+        },
+        {
+          "unit": "ott-household",
+          "strength": 2200,
+          "morale": 40
+        },
+        {
+          "unit": "ott-janissaries",
+          "strength": 8500,
+          "morale": 75
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "title": "Last stand on Çatal Tepe",
+      "time": "evening to dusk",
+      "durationSec": 12,
+      "narration": "The battle was decided in two or three hours, but it drags on because Timur wants Bayezid alive. Surrounded on the hill, the Janissaries protect their sultan to the last breath — about 10,000 of them die for that order. At dusk Bayezid's horse stumbles; Mahmud Khan, who asked for the honour of taking him, captures him, and the sultan is brought in chains to Timur's tent, where Timur is playing chess with Shah Rukh.",
+      "orders": [
+        {
+          "unit": "tim-vanguard",
+          "action": "attack",
+          "target": "ott-janissaries"
+        },
+        {
+          "unit": "tim-right",
+          "action": "attack",
+          "target": "ott-janissaries"
+        },
+        {
+          "unit": "tim-left",
+          "action": "attack",
+          "target": "ott-household"
+        },
+        {
+          "unit": "tim-elephants",
+          "action": "charge",
+          "target": "ott-household"
+        },
+        {
+          "unit": "tim-tatars",
+          "action": "bombard",
+          "target": "ott-janissaries"
+        },
+        {
+          "unit": "tim-anatolians",
+          "action": "attack",
+          "target": "ott-household"
+        },
+        {
+          "unit": "tim-reserve",
+          "action": "move",
+          "to": [
+            24,
+            16
+          ]
+        },
+        {
+          "unit": "ott-janissaries",
+          "action": "hold"
+        }
+      ],
+      "outcomes": [
+        {
+          "unit": "ott-household",
+          "strength": 0,
+          "status": "destroyed"
+        },
+        {
+          "unit": "ott-janissaries",
+          "strength": 300,
+          "status": "surrendered"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "summary": "A crushing Timurid victory. Bayezid I became the only Ottoman sultan ever taken prisoner in person; he died in captivity at Akşehir in 1402 (by illness or suicide — sources differ). His sons fought each other for eleven years in the Interregnum, Timur's grandson burned the Ottoman archives at Bursa, and Timur went on to take Smyrna from the Knights Hospitaller in a few days before turning back toward China.",
+    "casualties": {
+      "A": "~15,000–40,000 (modern estimates)",
+      "B": "~40,000–50,000, including some 10,000 Janissaries (video account)"
+    }
+  },
+  "sources": [
+    {
+      "title": "Teke Tek Bilim — Emir Timur, with Celal Şengör (YouTube)",
+      "url": "https://www.youtube.com/watch?v=b9CLwKlqw6U"
+    },
+    {
+      "title": "Battle of Ankara — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Ankara"
+    }
+  ]
+}
