@@ -42,6 +42,10 @@ The same app also contains the **agent office** the project grew out of: a pixel
 
 ## The Battles
 
+<p align="center">
+  <img src="webview-ui/public/characters.png" alt="Pixel Battles warriors: a Greek hoplite, a Roman legionary, an English longbow archer, a knight, an Ottoman janissary and a French line infantryman" width="336" height="84" style="image-rendering: pixelated;">
+</p>
+
 | Battle                                                           | Year      | Victor                          |
 | ---------------------------------------------------------------- | --------- | ------------------------------- |
 | [Battle of Marathon](battles/wiki/battles/marathon.md)           | 490 BCE   | Athens & Plataea                |
@@ -156,10 +160,6 @@ Click **Agent office** in the simulator's top bar to open it. The office turns t
 - **Sub-agents and Agent Teams** — sub-agents and Claude teammates appear as separate characters
 - **Embedded terminal** — launch agents and type to them from the browser
 - **Office layout editor** — design floors, walls, furniture, pets and named Areas
-
-<p align="center">
-  <img src="webview-ui/public/characters.png" alt="PixelBattles characters" width="320" height="72" style="image-rendering: pixelated;">
-</p>
 
 ### In the browser
 
