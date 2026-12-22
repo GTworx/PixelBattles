@@ -15,12 +15,14 @@
 </div>
 
 <div align="center">
-<a href="#getting-started">🚀 Getting Started</a> • <a href="#the-battles">⚔️ Battles</a> • <a href="battles/index.md">📖 Battle Wiki</a> • <a href="#the-agent-office">🏢 Agent Office</a> • <a href="CONTRIBUTING.md">🤝 Contributing</a> • <a href="CHANGELOG.md">📋 Changelog</a>
+<a href="https://pixelbattles.sooezy.academy/">🎮 Play it now</a> • <a href="#getting-started">🚀 Getting Started</a> • <a href="#the-battles">⚔️ Battles</a> • <a href="battles/index.md">📖 Battle Wiki</a> • <a href="#the-agent-office">🏢 Agent Office</a> • <a href="CONTRIBUTING.md">🤝 Contributing</a> • <a href="CHANGELOG.md">📋 Changelog</a>
 </div>
 
 <br/>
 
 PixelBattles replays historical battles as pixel art. Pick one, press **Simulate**, and watch the armies march, charge and break the way the sources describe. Then open the war-room chat, give different orders in plain language, and see whether history holds.
+
+**[Play it in your browser](https://pixelbattles.sooezy.academy/)** — nothing to install.
 
 It comes with fifteen scenarios, from Marathon to the Second World War, each backed by a wiki page that lists its sources.
 
