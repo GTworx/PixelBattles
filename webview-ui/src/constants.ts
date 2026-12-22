@@ -608,6 +608,13 @@ export const BATTLE_PROJECTILE_FLIGHT_SEC = 0.45;
 /** Max soldiers drawn per unit; the largest unit on the field gets this many. */
 export const BATTLE_MAX_SOLDIERS_PER_UNIT = 7;
 export const BATTLE_MIN_SOLDIERS_PER_UNIT = 2;
+/** Sideways formations: room for a head, helmet and crest between men in a rank,
+ *  and between ranks (men on foot; mounts and vehicles). */
+export const BATTLE_SIDE_ROW_PX = 18;
+/** Taller than the closed-up ranks, so it hangs lower, clear of its banner. */
+export const BATTLE_SIDE_DROP_PX = 3;
+export const BATTLE_SIDE_COLUMN_FOOT_PX = 14;
+export const BATTLE_SIDE_COLUMN_WIDE_PX = 17;
 /** Playback speeds offered in the toolbar. */
 export const BATTLE_SPEEDS = [0.5, 1, 2, 4] as const;
 /** Max entries kept in the battle log. */

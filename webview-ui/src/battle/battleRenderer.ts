@@ -53,6 +53,7 @@ import { Direction, TILE_SIZE, TileType } from '../office/types.js';
 import { getWallInstances, hasWallSprites } from '../office/wallTiles.js';
 import type { Fire } from './battleEffects.js';
 import type { BattleState, SimUnit } from './battleEngine.js';
+import { formation } from './battleFormation.js';
 import { UNIT_STATS } from './battleRules.js';
 import type { Facing, Scenario, SideId, UnitType } from './battleTypes.js';
 
@@ -278,25 +279,6 @@ function drawUnitBase(
   ctx.restore();
 }
 
-/** Soldier slots around the unit centre: ranks perpendicular to its facing. */
-function formation(n: number, facing: Facing): Array<{ dx: number; dy: number }> {
-  const perRank = Math.min(4, n);
-  const slots: Array<{ dx: number; dy: number }> = [];
-  for (let i = 0; i < n; i++) {
-    const rank = Math.floor(i / perRank);
-    const file = i % perRank;
-    const inRank = Math.min(perRank, n - rank * perRank);
-    const across = (file - (inRank - 1) / 2) * 10;
-    const depth = rank * 8 - 4;
-    const horizontal = facing === 'left' || facing === 'right';
-    const sign = facing === 'down' || facing === 'right' ? -1 : 1;
-    slots.push(
-      horizontal ? { dx: depth * sign, dy: across * 0.8 } : { dx: across, dy: depth * sign },
-    );
-  }
-  return slots;
-}
-
 function soldierCount(u: SimUnit, maxStrength: number): number {
   const span = BATTLE_MAX_SOLDIERS_PER_UNIT - BATTLE_MIN_SOLDIERS_PER_UNIT;
   const n = BATTLE_MIN_SOLDIERS_PER_UNIT + Math.round(span * Math.sqrt(u.strength / maxStrength));
@@ -322,14 +304,14 @@ function pushUnitDrawables(
   const moving = u.moving;
   const alpha = u.status === 'active' ? 1 : u.status === 'surrendered' ? 0.55 : 0.6;
   const mirror = u.facing === 'left';
-  const slots = formation(soldierCount(u, maxStrength), u.facing);
+  const vehicle = vehicleSprite(u.type);
+  const slots = formation(soldierCount(u, maxStrength), u.facing, vehicle !== null);
   const [palA, palB] = SIDE_PALETTES[u.side];
 
   slots.forEach((slot, i) => {
     const px = ux + slot.dx;
     const py = uy + slot.dy;
     const zY = py + TILE_SIZE / 2;
-    const vehicle = vehicleSprite(u.type);
     if (vehicle) {
       const cached = getCachedSprite(vehicle, zoom);
       const vx = Math.round(ox + px * zoom - cached.width / 2);
