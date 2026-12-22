@@ -1,7 +1,7 @@
 {
   "name": "pixel-battles",
   "displayName": "PixelBattles",
-  "description": "Pixel art office where your Claude Code agents come to life as animated characters",
+  "description": "Replay history's great battles in pixel art, then change the orders and see if history holds. Includes a pixel-art office for your Claude Code agents.",
   "version": "1.5.0",
   "publisher": "gtworx",
   "repository": {
