@@ -1,129 +1,106 @@
 <h1 align="center">
-  <a href="https://github.com/GTworx/PixelBattles/discussions">
-    <img src="webview-ui/public/banner.png" alt="PixelBattles">
+  <a href="https://github.com/GTworx/PixelBattles">
+    <img src="webview-ui/public/banner.png" alt="PIXEL BATTLES — Replay History. Then Rewrite It.">
   </a>
 </h1>
 
-<h2 align="center">The most playful way to orchestrate your agents</h2>
+<h2 align="center">The most playful way to replay history's great battles</h2>
 
 <div align="center">
 
-[![version](https://img.shields.io/endpoint?url=https%3A%2F%2Fgist.githubusercontent.com%2Fpablodelucca%2F3cd28398fa4a2c0a636e1d51d41aee39%2Fraw%2Fversion.json)](https://github.com/GTworx/PixelBattles/releases)
-[![marketplaces](https://img.shields.io/endpoint?url=https%3A%2F%2Fgist.githubusercontent.com%2Fpablodelucca%2F3cd28398fa4a2c0a636e1d51d41aee39%2Fraw%2Finstalls.json)](https://marketplace.visualstudio.com/items?itemName=gtworx.pixel-battles)
-[![npm downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fgist.githubusercontent.com%2Fpablodelucca%2F3cd28398fa4a2c0a636e1d51d41aee39%2Fraw%2Fnpm-downloads.json)](https://www.npmjs.com/package/pixel-battles)
+[![version](https://img.shields.io/github/package-json/v/GTworx/PixelBattles?color=0183ff&style=flat)](CHANGELOG.md)
 [![stars](https://img.shields.io/github/stars/GTworx/PixelBattles?logo=github&color=0183ff&style=flat)](https://github.com/GTworx/PixelBattles/stargazers)
-[![license](https://img.shields.io/github/license/GTworx/PixelBattles?color=0183ff&style=flat)](https://github.com/GTworx/PixelBattles/blob/main/LICENSE)
-[![discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white&style=flat)](https://discord.gg/Yk7jXebv9H)
+[![license](https://img.shields.io/github/license/GTworx/PixelBattles?color=0183ff&style=flat)](LICENSE)
 
 </div>
 
 <div align="center">
-<a href="https://marketplace.visualstudio.com/items?itemName=gtworx.pixel-battles">🛒 VS Code Marketplace</a> • <a href="https://open-vsx.org/extension/gtworx/pixel-battles">🛒 Open VSX</a> • <a href="https://www.npmjs.com/package/pixel-battles">📦 npm</a> • <a href="https://discord.gg/Yk7jXebv9H">👾 Discord</a> • <a href="https://github.com/GTworx/PixelBattles/discussions">💬 Discussions</a> • <a href="CONTRIBUTING.md">🤝 Contributing</a> • <a href="CHANGELOG.md">📋 Changelog</a>
+<a href="#getting-started">🚀 Getting Started</a> • <a href="#the-battles">⚔️ Battles</a> • <a href="battles/index.md">📖 Battle Wiki</a> • <a href="#the-agent-office">🏢 Agent Office</a> • <a href="CONTRIBUTING.md">🤝 Contributing</a> • <a href="CHANGELOG.md">📋 Changelog</a>
 </div>
 
 <br/>
 
-PixelBattles turns the AI coding agents running in your terminals into animated pixel-art characters working in a tiny office. They walk to their desks, sit down, type when they're editing files, read when they're searching, and flag you visually when they're stuck waiting for input.
+PixelBattles replays historical battles as pixel art. Pick one, press **Simulate**, and watch the armies march, charge and break the way the sources describe. Then open the war-room chat, give different orders in plain language, and see whether history holds.
 
-It ships in two forms from the same codebase:
+It comes with fifteen scenarios, from Marathon to the Second World War, each backed by a wiki page that lists its sources.
 
-- **VS Code extension** — [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=gtworx.pixel-battles) and [Open VSX](https://open-vsx.org/extension/gtworx/pixel-battles). Agents launch into VS Code terminals; characters render in the panel area.
-- **Standalone CLI** — `npx pixel-battles` starts a local server and serves the same office as a browser app, useful for tmux, remote, and non-VS Code workflows.
+The same app also contains the **agent office** the project grew out of: a pixel-art office where your Claude Code terminals become animated characters. See [The Agent Office](#the-agent-office).
 
-The architecture is fully agent-agnostic and editor-agnostic: a typed `HookProvider` interface defines the integration boundary so adding a new AI tool is a single subdirectory of code. Claude Code is the reference implementation today; Codex, Gemini, Cursor, and others are on the roadmap.
-
-![PixelBattles screenshot](webview-ui/public/office.png)
+![The Battle of Cannae in PixelBattles: the Carthaginian crescent folding around the Roman centre](docs/images/battle-simulator.png)
 
 ## Features
 
-- **One agent, one character** — every Claude Code terminal gets its own animated character
-- **Live activity tracking** — characters animate based on what the agent is actually doing (writing, reading, running commands)
-- **Office layout editor** — design your office with floors, walls, and furniture using a built-in editor
-- **Speech bubbles** — visual indicators when an agent is waiting for input or awaiting permission
-- **Sound notifications** — optional chimes when an agent finishes its turn or requests permission
-- **Sub-agents and Agent Teams** — see ephemeral sub-agents and persistent Claude teammates as separate characters, including team roles and lifecycle changes
-- **Persistent layouts** — your office design is saved and shared across VS Code windows
-- **Shared layout and assets** — import/export layouts and load external character, pet, and furniture packs
-- **Areas** — paint named areas onto the office, map workspace folders to them, and new agents sit inside the areas mapped to their folder
-- **Diverse characters** — 6 diverse characters. These are based on the amazing work of [JIK-A-4, Metro City](https://jik-a-4.itch.io/metrocity-free-topdown-character-pack).
+- **Historical replay** — each battle plays through its recorded phases, and unit strengths and morale follow the historical outcomes
+- **What-if mode** — your first accepted order takes the battle off the record; from then on the combat rules decide
+- **War-room chat** — ask why a flank collapsed, or order the cavalry to charge it; an LLM running on [Ollama](https://ollama.com) turns your words into unit orders
+- **Pixel armies** — infantry, archers, cavalry, chariots, elephants, artillery, ships, tanks and aircraft on terrain maps, with period flags
+- **Sound and effects** — bugles, drums, hooves, volleys, smoke and fire that match the era, all synthesized in the browser
+- **Battle wiki** — linked pages on the battles, their commanders, and the tactics and weapons involved
+- **Works on phones** — swipe between the map and the war room, or turn the phone sideways for a full-screen battle
 
-<p align="center">
-  <img src="webview-ui/public/characters.png" alt="PixelBattles characters" width="320" height="72" style="image-rendering: pixelated;">
-</p>
+## The Battles
 
-## Where This Is Going
-
-The vision is: play a game, build a product. Two goals follow from it: to build a familiar, intuitive interface for running and orchestrating a lot of agents; and to make the hours you spend doing it feel less like administration and more like play.
-
-Roughly three stages get there:
-
-1. **Everywhere, with everything.** Today it's Claude Code in VS Code or the browser. It should be whatever agent you run, wherever you work. A new CLI is a subdirectory, not a rewrite — this is where help is most useful right now.
-2. **Actually a game.** Health bars for rate limits and token budgets. Scores for whatever you care about. Furniture that _does_ things. Offices you open like save files, one per project.
-3. **Expand the orchestration frontier.** Orchestrator characters. Form a team by dragging a box around them. Hand work between agents. Point them at a board and let them pick up tasks themselves.
-
-Most of this is still ahead. See [Issues](https://github.com/GTworx/PixelBattles/issues) and [Discussions](https://github.com/GTworx/PixelBattles/discussions) for what's open, and [CONTRIBUTING.md](CONTRIBUTING.md) to jump in.
+| Battle                                                           | Year      | Victor                          |
+| ---------------------------------------------------------------- | --------- | ------------------------------- |
+| [Battle of Marathon](battles/wiki/battles/marathon.md)           | 490 BCE   | Athens & Plataea                |
+| [Battle of Thermopylae](battles/wiki/battles/thermopylae.md)     | 480 BCE   | Achaemenid Empire (Persia)      |
+| [Battle of Gaugamela](battles/wiki/battles/gaugamela.md)         | 331 BCE   | Macedonia & the Hellenic League |
+| [Battle of Cannae](battles/wiki/battles/cannae.md)               | 216 BCE   | Carthage                        |
+| [Battle of Hastings](battles/wiki/battles/hastings.md)           | 1066      | Normans                         |
+| [Battle of Manzikert](battles/wiki/battles/manzikert.md)         | 1071      | Seljuk Empire                   |
+| [Battle of Ankara](battles/wiki/battles/ankara.md)               | 1402      | Timurid Empire                  |
+| [Battle of Agincourt](battles/wiki/battles/agincourt.md)         | 1415      | England                         |
+| [Fall of Constantinople](battles/wiki/battles/constantinople.md) | 1453      | Ottoman Empire                  |
+| [Battle of Preveza](battles/wiki/battles/preveza.md)             | 1538      | Ottoman Empire                  |
+| [Battle of Waterloo](battles/wiki/battles/waterloo.md)           | 1815      | Seventh Coalition               |
+| [World War I](battles/wiki/battles/world-war-i.md)               | 1914–1918 | Entente                         |
+| [The Pacific War](battles/wiki/battles/pacific-war.md)           | 1937–1945 | Allies                          |
+| [World War II in Europe](battles/wiki/battles/world-war-ii.md)   | 1939–1945 | Allies                          |
+| [Battle of Stalingrad](battles/wiki/battles/stalingrad.md)       | 1942–1943 | Soviet Union                    |
 
 ## Requirements
 
-- [Claude Code CLI](https://docs.anthropic.com/en/docs/claude-code) installed and configured
-- **VS Code extension:** VS Code 1.105.0 or later
-- **Standalone CLI:** Node.js 20 or later
+- Node.js 20 or later
 - Windows, Linux, or macOS
+- **War-room chat (optional):** [Ollama](https://ollama.com), locally or in the cloud. Battles play without it.
+- **Agent office (optional):** [Claude Code CLI](https://docs.anthropic.com/en/docs/claude-code) installed and configured
+- **VS Code extension (optional):** VS Code 1.105.0 or later
 
 ## Getting Started
 
-### VS Code extension
-
-1. Install PixelBattles from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=gtworx.pixel-battles) or [Open VSX](https://open-vsx.org/extension/gtworx/pixel-battles).
-2. Open the **PixelBattles** panel beside the terminal.
-3. Click **+ Agent** to open its drawer of **Directories**, then click one to launch Claude Code in it. Your workspace folders are listed there once you turn on **Settings → Show Workspace Folders**; **+ Directory** adds your own (a name, a path, and optionally the Areas its agents should sit in), and the pencil on a row you added edits or deletes it.
-
-To use Claude with `--dangerously-skip-permissions`, turn on **Settings → Skip Permissions**. It stays on for every agent launched from that host until you turn it off. Only use this when you accept the security implications.
-
-PixelBattles also detects Claude sessions started outside the extension. Turn on **Settings → Watch All Sessions** to include sessions from other workspaces.
-
-### Standalone CLI
-
-Run PixelBattles from the workspace whose Claude sessions you want to see:
+PixelBattles is not on npm or the VS Code Marketplace yet, so build it from source:
 
 ```bash
-cd /path/to/your/project
-npx pixel-battles
+git clone https://github.com/GTworx/PixelBattles.git
+cd PixelBattles
+npm install
+npm run build
+node dist/cli.js
 ```
 
-The CLI chooses a free local port and prints the URL. Click **+ Agent** to open the Directory drawer and click a Directory to launch Claude Code in it; the agent's terminal opens in the browser. **+ Directory** adds your own, and **Settings → Show Start Directory** lists the directory the CLI was started from. On a phone, tap the **+** card to open the same drawer and tap a Directory to launch (long-press a Directory you added to edit it). Claude Code started in your own terminal is picked up too. To install the command globally instead:
+The CLI picks a free local port and prints a URL. Open that URL, choose a battle and press **Simulate**.
+
+### Controls
+
+- **Simulate / Pause** — the toolbar button or **Space**; speeds run from 0.5× to 4×
+- **Jump to a phase** — click the phase bar; this restarts the historical replay from that point
+- **Inspect a unit** — click it to see its strength, morale, orders and commander
+- **Refer to a unit or tile in the chat** — use **+ mention in chat** on a selected unit, or right-click the map to insert a tile
+- **HISTORICAL / WHAT-IF** — the badge shows whether the battle still follows the record; **Restart** returns to the historical deployment
+
+### War-room chat
+
+The chat uses your local Ollama. Start Ollama and pull the default model once:
 
 ```bash
-npm install --global pixel-battles
-pixel-battles
+ollama pull qwen3.8:latest
 ```
 
-Use a fixed address or port when needed:
+Set `PIXEL_BATTLES_OLLAMA_MODEL` or `PIXEL_BATTLES_OLLAMA_URL` before starting the CLI to use a different model or address. The chat only works from the tokened URL the CLI prints.
 
-```bash
-pixel-battles --port 3100
-pixel-battles --host 127.0.0.1 --port 3100
-pixel-battles --no-terminal
-pixel-battles --help
-```
+Questions leave the battle alone. Accepted orders take effect at once, and each order is listed with ✓, or ✗ and the reason it was refused.
 
-The default bind address is `127.0.0.1`. Binding to `0.0.0.0` exposes the UI and WebSocket to the local network; do this only on a trusted network.
-
-Open the URL the CLI prints - it carries a `?token=` for this server. Any browser can watch the office without it, but installing or removing hooks (which edits your agent tool's own settings file, like the `~/.claude/settings.json`), launching agents from the browser and attaching to their terminals are only offered to a session that has the token, so an untokened client on the network cannot approve or do any of it. Open the bare address instead and the hooks toggle in Settings is refused (reporting the actual install state rather than appearing to work) and the **+ Agent** button explains what it needs. Standalone keeps the same token across restarts (in `~/.pixel-battles/standalone-token`, readable only by you), so a bookmarked or home-screen URL keeps working — as long as the port stays the same too, which takes `--port` (the default port is picked fresh on every start).
-
-Treat that URL as a secret: the token is a bearer capability, not proof of being local. Whoever holds it can approve the hook install from anywhere the server is reachable — so don't paste the URL into a shared channel, and note that it also lands in your browser history (the server's own request log redacts it).
-
-Pass `--no-terminal` to disable the embedded terminal — watch agents without launching or attaching to them from the browser.
-
-Copying from the embedded terminal is verbatim: Cmd+C (Mac), Ctrl+C or Ctrl+Shift+C with a selection (Windows, Linux), the browser's Copy, and the **Copy** button on a phone copy exactly what is on screen. Claude Code wraps long prose into lines indented two spaces; to copy such a passage as flowing text instead, select it and press **Alt+C** (**Option+C** on a Mac), or tap **Copy as text** on a phone. On a phone opened over plain `http://` (a LAN address), the paste key asks for the text in a prompt, since the page cannot read the clipboard there.
-
-### Running the extension and standalone together
-
-The extension and standalone CLI can run at the same time. Each server registers under `~/.pixel-battles/servers/`; the hook script sends events to all active registrations. VS Code and standalone keep separate agents, seats, and settings while using the shared office layout.
-
-Stop a standalone server with **Ctrl+C**. It removes only its own registration.
-
-### Netlify (Battle Simulator as a static site)
+### Host it on Netlify
 
 The repository deploys to Netlify as-is: `netlify.toml` runs `npm run build:static` and publishes `dist/webview`. Netlify serves files only, so the hosted site is the Battle Simulator alone — battle selector, maps, simulation, sound and flags. The Claude agent office, terminals and hooks need the PixelBattles server and are not part of it.
 
@@ -152,7 +129,80 @@ The ⚙ button in the chat panel sets the Ollama address and model (default `qwe
 
 To try the static build locally: `npm run build:static`, then serve `dist/webview` with any static file server.
 
-## Customizing the Office
+### Add a battle
+
+A battle is one wiki page and one scenario file; no code changes are needed.
+
+1. Write `battles/wiki/battles/<slug>.md` and `battles/scenarios/<slug>.json`, following [battles/SCHEMA.md](battles/SCHEMA.md). Maps are 48×30 tiles of terrain characters.
+2. Validate the scenario and rebuild the wiki index:
+
+   ```bash
+   node scripts/validate-battles.mjs
+   node scripts/build-battle-index.mjs
+   ```
+
+3. Append an entry to [battles/log.md](battles/log.md).
+
+## The Agent Office
+
+Click **Agent office** in the simulator's top bar to open it. The office turns the Claude Code agents in your terminals into characters who walk to their desks, type when they edit files, read when they search, and flag you when they need input. It runs in the browser from the CLI and as a VS Code extension; the Netlify site does not include it.
+
+![The PixelBattles agent office](webview-ui/public/office.png)
+
+- **One agent, one character** — every Claude Code terminal gets its own, animated by what the agent is doing
+- **Speech bubbles and sounds** — see and hear when an agent finishes or needs permission
+- **Sub-agents and Agent Teams** — sub-agents and Claude teammates appear as separate characters
+- **Embedded terminal** — launch agents and type to them from the browser
+- **Office layout editor** — design floors, walls, furniture, pets and named Areas
+
+<p align="center">
+  <img src="webview-ui/public/characters.png" alt="PixelBattles characters" width="320" height="72" style="image-rendering: pixelated;">
+</p>
+
+### In the browser
+
+Start the CLI from the workspace whose Claude sessions you want to see:
+
+```bash
+cd /path/to/your/project
+node /path/to/PixelBattles/dist/cli.js
+```
+
+Click **+ Agent** to open the Directory drawer, then click a Directory to launch Claude Code in it. **+ Directory** adds your own, and **Settings → Show Start Directory** lists the directory the CLI was started from. On a phone, tap the **+** card instead. Claude Code started in your own terminal is picked up too.
+
+Useful options (`--help` lists them all):
+
+```bash
+node dist/cli.js --port 3100
+node dist/cli.js --host 127.0.0.1 --port 3100
+node dist/cli.js --no-terminal
+```
+
+The default bind address is `127.0.0.1`. Binding to `0.0.0.0` exposes the UI and WebSocket to the local network; do this only on a trusted network.
+
+Open the URL the CLI prints - it carries a `?token=` for this server. Any browser can watch the office without it, but installing or removing hooks (which edits your agent tool's own settings file, like the `~/.claude/settings.json`), launching agents from the browser and attaching to their terminals are only offered to a session that has the token, so an untokened client on the network cannot approve or do any of it. Open the bare address instead and the hooks toggle in Settings is refused (reporting the actual install state rather than appearing to work) and the **+ Agent** button explains what it needs. Standalone keeps the same token across restarts (in `~/.pixel-battles/standalone-token`, readable only by you), so a bookmarked or home-screen URL keeps working — as long as the port stays the same too, which takes `--port` (the default port is picked fresh on every start).
+
+Treat that URL as a secret: the token is a bearer capability, not proof of being local. Whoever holds it can approve the hook install from anywhere the server is reachable — so don't paste the URL into a shared channel, and note that it also lands in your browser history (the server's own request log redacts it).
+
+Pass `--no-terminal` to disable the embedded terminal — watch agents without launching or attaching to them from the browser.
+
+Copying from the embedded terminal is verbatim: Cmd+C (Mac), Ctrl+C or Ctrl+Shift+C with a selection (Windows, Linux), the browser's Copy, and the **Copy** button on a phone copy exactly what is on screen. Claude Code wraps long prose into lines indented two spaces; to copy such a passage as flowing text instead, select it and press **Alt+C** (**Option+C** on a Mac), or tap **Copy as text** on a phone. On a phone opened over plain `http://` (a LAN address), the paste key asks for the text in a prompt, since the page cannot read the clipboard there.
+
+### In VS Code
+
+Press **F5** in this repository to launch the Extension Development Host, or [build and install a `.vsix`](CONTRIBUTING.md#build-and-install-the-packaged-extension-locally). Then open the **PixelBattles** panel beside the terminal and click **+ Agent** to choose a Directory. Turn on **Settings → Show Workspace Folders** to list your workspace folders there.
+
+To use Claude with `--dangerously-skip-permissions`, turn on **Settings → Skip Permissions**. It stays on for every agent launched from that host until you turn it off. Only use this when you accept the security implications.
+
+PixelBattles also detects Claude sessions started outside the extension. Turn on **Settings → Watch All Sessions** to include sessions from other workspaces.
+
+### Running the extension and standalone together
+
+The extension and standalone CLI can run at the same time. Each server registers under `~/.pixel-battles/servers/`; the hook script sends events to all active registrations. VS Code and standalone keep separate agents, seats, and settings while using the shared office layout.
+
+Stop a standalone server with **Ctrl+C**. It removes only its own registration.
+
+### Customizing the office
 
 Click **Layout** to edit the office:
 
@@ -165,7 +215,7 @@ Click **Layout** to edit the office:
 
 Layouts can grow to 64×64 tiles by clicking the ghost border outside the current grid.
 
-### Office assets
+#### Office assets
 
 Bundled furniture, floors, walls, carpets, characters, and pets live under `webview-ui/public/assets/`. Furniture manifests describe sprites, rotation groups, state groups, and animation frames.
 
@@ -173,7 +223,15 @@ Use **Settings → Add Asset Directory** to load external characters, pets, and 
 
 ## How It Works
 
-PixelBattles uses two Claude Code detection paths:
+### Battles
+
+Each scenario holds a map, two armies and a list of phases with orders and recorded outcomes. In a historical replay, units carry out those orders while their strength and morale move toward the recorded numbers. Once you change the battle, the recorded outcomes stop applying: frontage, terrain, charges, flank attacks, encirclement and morale decide the fighting. Units you have not commanded keep following the script while their targets are still in the fight.
+
+The chat sends the model the battle's map, its wiki page and the current state of the simulation, and gets back a reply plus a list of orders.
+
+### Agent office
+
+The office uses two Claude Code detection paths:
 
 - **Hooks mode** (default) — a hook script receives Claude events such as `SessionStart`, `PreToolUse`, `PermissionRequest`, and `Stop`. It discovers active PixelBattles servers and sends authenticated events to each one.
 - **Heuristic mode** (fallback) — when hooks are unavailable, the runtime infers agent status by scanning Claude's JSONL session transcripts under `~/.claude/projects/`. Transcripts are also read in hooks mode for details not present in an event.
@@ -184,27 +242,16 @@ PixelBattles does not modify Claude Code. Its hook configuration and persistent 
 
 ### Architecture
 
-- **`core/`** — provider, adapter, transport, schema, and AsyncAPI message contracts with no runtime side effects.
-- **`server/`** — shared Fastify server, agent runtime, persistence, Claude provider, transcript scanning, and standalone CLI.
+- **`battles/`** — the battle wiki, scenario files and their schema.
+- **`core/`** — shared contracts: provider, adapter, transport and AsyncAPI messages, plus the war-room prompt.
+- **`server/`** — Fastify server, battle API, agent runtime, persistence, Claude provider and standalone CLI.
+- **`webview-ui/`** — React 19, Vite and Canvas 2D; the simulator lives in `src/battle/`, the office in `src/office/`.
 - **`adapters/vscode/`** — the VS Code adapter: terminal, persistence, and webview bridge.
-- **`webview-ui/`** — React 19, Vite, Canvas 2D, and adapter-specific transports for VS Code and browser WebSocket clients.
+- **`netlify/`** — the hosted site's war-room chat function.
 
 The extension and CLI are bundled with esbuild; the webview is built with Vite. Unit tests use Vitest and Node's test runner, and end-to-end coverage uses Playwright against VS Code and standalone.
 
 ## Development
-
-```bash
-git clone https://github.com/GTworx/PixelBattles.git
-cd pixel-battles
-npm install
-npm run build
-```
-
-Press **F5** in VS Code to launch the Extension Development Host. To run the standalone bundle built from source:
-
-```bash
-node dist/cli.js
-```
 
 Common checks:
 
@@ -214,6 +261,8 @@ npm run lint
 npm test
 npm run e2e
 ```
+
+`npm run build:static` writes to the same `dist/webview` folder as the normal build. Run `npm run build:webview` before using the CLI again.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow and [e2e/README.md](e2e/README.md) for the end-to-end suite.
 
@@ -234,35 +283,20 @@ The staged output serves the combined `e2e`, `server`, and `webview` Allure repo
 
 ## Troubleshooting
 
+- **The war-room chat does not answer:** check that Ollama is running and the model is pulled, and that you opened the URL with its `?token=`.
+- **There is no sound:** browsers only allow audio after a click. Press **Simulate**, and check that the toolbar does not say **Muted**.
+- **There is no Agent office button:** `dist/webview` holds the static build. Run `npm run build:webview`.
 - **Standalone will not start:** verify Node.js 20+, omit `--port` to choose a free port, or select another fixed port.
 - **An agent is missing:** confirm **Settings → Instant Detection (Hooks)** is on and that the session belongs to the current workspace. Enable **Watch All Sessions** if needed.
-- **The UI looks disconnected:** open **Settings → Debug View** to inspect the server connection, transcript path, and latest agent data.
-- **Extension and standalone are both running:** this is supported. Current versions create separate files under `~/.pixel-battles/servers/`; stopping one does not remove the other.
+- **The office looks disconnected:** open **Settings → Debug View** to inspect the server connection, transcript path, and latest agent data.
 
 ## Community & Contributing
 
-Join the [Discord](https://discord.gg/Yk7jXebv9H) to chat with other users and follow development. Use [Issues](https://github.com/GTworx/PixelBattles/issues) to report bugs or request features, and [Discussions](https://github.com/GTworx/PixelBattles/discussions) for questions and ideas.
+Use [Issues](https://github.com/GTworx/PixelBattles/issues) to report bugs, suggest battles or correct the history. See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request and read our [Code of Conduct](CODE_OF_CONDUCT.md) before participating.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request and read our [Code of Conduct](CODE_OF_CONDUCT.md) before participating.
+## Credits
 
-## Supporting the Project
-
-<a href="https://github.com/sponsors/pablodelucca">
-  <img src="https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=github" alt="GitHub Sponsors">
-</a>
-<a href="https://ko-fi.com/pablodelucca">
-  <img src="https://img.shields.io/badge/Support-Ko--fi-ff5e5b?logo=ko-fi" alt="Ko-fi">
-</a>
-
-## Star History
-
-<a href="https://www.star-history.com/?repos=GTworx%2FPixelBattles&type=date&legend=bottom-right">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=GTworx/PixelBattles&type=date&theme=dark&legend=bottom-right&sealed_token=Vn3YGMuZ_HFZAf56zIUQGCBJDYtDq38sOReKlcxWklxR_ilwVLynb7CPraf5uPhnAU7fwHXXoO88tzLkq9tpEYIExl4N8tcXOmu0ehAXPu5DdXNwjixYsxb00LSfeJ25f_jLkcZcTpRKLKYOb9p4_dR1jjAyrWDs7aicdbqejaDtLcVyj-oSoKkBfrS5" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=GTworx/PixelBattles&type=date&legend=bottom-right&sealed_token=Vn3YGMuZ_HFZAf56zIUQGCBJDYtDq38sOReKlcxWklxR_ilwVLynb7CPraf5uPhnAU7fwHXXoO88tzLkq9tpEYIExl4N8tcXOmu0ehAXPu5DdXNwjixYsxb00LSfeJ25f_jLkcZcTpRKLKYOb9p4_dR1jjAyrWDs7aicdbqejaDtLcVyj-oSoKkBfrS5" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=GTworx/PixelBattles&type=date&legend=bottom-right&sealed_token=Vn3YGMuZ_HFZAf56zIUQGCBJDYtDq38sOReKlcxWklxR_ilwVLynb7CPraf5uPhnAU7fwHXXoO88tzLkq9tpEYIExl4N8tcXOmu0ehAXPu5DdXNwjixYsxb00LSfeJ25f_jLkcZcTpRKLKYOb9p4_dR1jjAyrWDs7aicdbqejaDtLcVyj-oSoKkBfrS5" />
- </picture>
-</a>
+PixelBattles is built on [Pixel Agents](https://github.com/pixel-agents-hq/pixel-agents) by [Pablo De Lucca](https://github.com/pablodelucca) and its contributors. The characters are based on [JIK-A-4's Metro City](https://jik-a-4.itch.io/metrocity-free-topdown-character-pack) pack.
 
 ## License
 
