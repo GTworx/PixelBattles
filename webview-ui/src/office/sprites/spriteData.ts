@@ -52,7 +52,7 @@ export function getLoadedCharacterCount(): number {
 }
 
 /** Flip a SpriteData horizontally (for generating left sprites from right) */
-function flipSpriteHorizontal(sprite: SpriteData): SpriteData {
+export function flipSpriteHorizontal(sprite: SpriteData): SpriteData {
   return sprite.map((row) => [...row].reverse());
 }
 

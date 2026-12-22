@@ -1,7 +1,7 @@
 /**
  * Draws a battle: terrain tiles, walls (the office wall auto-tiles), trees,
  * mountains and houses as z-sorted props, then each unit as a small formation
- * of office characters (mounted on horses, elephants, guns, ships or tanks by
+ * of soldiers dressed for their army and era (warriorLooks.ts; mounted on horses, elephants, guns, ships or tanks by
  * unit type) under a banner in its side's colour.
  */
 import {
@@ -16,7 +16,6 @@ import {
   BATTLE_WALL_COLOR,
   TYPE_FRAME_DURATION_SEC,
 } from '../constants.js';
-import { getCharacterSprite } from '../office/engine/characters.js';
 import { mapOffset } from '../office/projection.js';
 import { FLAG_H, getFlagSprite } from '../office/sprites/battleFlags.js';
 import {
@@ -46,14 +45,11 @@ import {
   TREE_SPRITE,
 } from '../office/sprites/battleSprites.js';
 import { getCachedSprite } from '../office/sprites/spriteCache.js';
-import { getCharacterSprites } from '../office/sprites/spriteData.js';
-import type {
-  Character,
-  FurnitureInstance,
-  SpriteData,
-  TileType as TileTypeVal,
-} from '../office/types.js';
-import { CharacterState, Direction, TILE_SIZE, TileType } from '../office/types.js';
+import { warriorLookFor } from '../office/sprites/warriorLooks.js';
+import type { WarriorLook } from '../office/sprites/warriorSprites.js';
+import { getWarriorSprites } from '../office/sprites/warriorSprites.js';
+import type { FurnitureInstance, SpriteData, TileType as TileTypeVal } from '../office/types.js';
+import { Direction, TILE_SIZE, TileType } from '../office/types.js';
 import { getWallInstances, hasWallSprites } from '../office/wallTiles.js';
 import type { Fire } from './battleEffects.js';
 import type { BattleState, SimUnit } from './battleEngine.js';
@@ -61,7 +57,7 @@ import { UNIT_STATS } from './battleRules.js';
 import type { Facing, Scenario, SideId, UnitType } from './battleTypes.js';
 
 const WALK_FRAME_SEC = 0.15;
-/** Two character palettes per side, alternating through the ranks. */
+/** Two faces (character palettes) per side, alternating through the ranks. */
 const SIDE_PALETTES: Record<SideId, [number, number]> = { A: [0, 2], B: [3, 5] };
 const FACING_TO_DIR: Record<Facing, Direction> = {
   down: Direction.DOWN,
@@ -215,6 +211,13 @@ export function renderBattle(
       zoom,
       view.time,
       sideFlag[u.side],
+      warriorLookFor({
+        flag: scenario.sides[u.side === 'A' ? 0 : 1].flag,
+        color: sideColor[u.side],
+        year: state.year,
+        type: u.type,
+        name: u.name,
+      }),
     );
   }
   for (const fire of state.fires) {
@@ -312,6 +315,7 @@ function pushUnitDrawables(
   zoom: number,
   time: number,
   flag: SpriteData,
+  look: WarriorLook,
 ): void {
   const { x: ux, y: uy } = unitPx(u);
   const fighting = u.status === 'active' && (!!u.engagedWith || !!u.firingAt);
@@ -333,15 +337,16 @@ function pushUnitDrawables(
       out.push({ zY: zY - 0.1, draw: (c) => drawImage(c, cached, vx, vy, mirror, alpha) });
       if (u.type === 'armor' || u.type === 'ships' || u.type === 'aircraft') return; // crew hidden inside
     }
-    const ch = soldier(u, i % 2 === 0 ? palA : palB, px, py, moving, fighting, time, i);
-    const sprite = getCharacterSprite(ch, getCharacterSprites(ch.palette, ch.hueShift));
+    const riding = !!vehicle && (MOUNTED.has(u.type) || u.type === 'elephants');
+    const sprites = getWarriorSprites(look, i % 2 === 0 ? palA : palB, riding);
+    const dir = FACING_TO_DIR[u.facing];
+    const sprite = moving
+      ? sprites.walk[dir][riding ? 1 : Math.floor(time / WALK_FRAME_SEC + i) % 4]
+      : fighting
+        ? sprites.fight[dir][Math.floor(time / TYPE_FRAME_DURATION_SEC + i) % 2]
+        : sprites.walk[dir][1];
     const cached = getCachedSprite(sprite, zoom);
-    const lift =
-      vehicle && (MOUNTED.has(u.type) || u.type === 'elephants')
-        ? u.type === 'elephants'
-          ? 9
-          : 5
-        : 0;
+    const lift = riding ? (u.type === 'elephants' ? 9 : 5) : 0;
     const dx = Math.round(ox + px * zoom - cached.width / 2);
     const dy = Math.round(oy + (py - lift) * zoom - cached.height + 6 * zoom);
     out.push({ zY, draw: (c) => drawImage(c, cached, dx, dy, false, alpha) });
@@ -381,54 +386,6 @@ function vehicleSprite(type: UnitType): SpriteData | null {
     default:
       return null;
   }
-}
-
-/** A throwaway Character for the office sprite picker (walk / "typing" = fighting). */
-function soldier(
-  u: SimUnit,
-  palette: number,
-  x: number,
-  y: number,
-  moving: boolean,
-  fighting: boolean,
-  time: number,
-  i: number,
-): Character {
-  const state = moving ? CharacterState.WALK : fighting ? CharacterState.TYPE : CharacterState.IDLE;
-  const frame = moving
-    ? Math.floor(time / WALK_FRAME_SEC + i) % 4
-    : Math.floor(time / TYPE_FRAME_DURATION_SEC + i) % 2;
-  return {
-    id: 0,
-    state,
-    dir: FACING_TO_DIR[u.facing],
-    x,
-    y,
-    tileCol: 0,
-    tileRow: 0,
-    path: [],
-    moveProgress: 0,
-    currentTool: UNIT_STATS[u.type].ranged > 0 && u.firingAt ? 'Read' : null,
-    palette,
-    hueShift: 0,
-    frame,
-    frameTimer: 0,
-    wanderTimer: 0,
-    wanderCount: 0,
-    wanderLimit: 0,
-    isActive: true,
-    seatId: null,
-    bubbleType: null,
-    bubbleTimer: 0,
-    seatTimer: 0,
-    isSubagent: false,
-    parentAgentId: null,
-    matrixEffect: null,
-    matrixEffectTimer: 0,
-    matrixEffectSeeds: [],
-    contextTokens: 0,
-    maxContextTokens: 0,
-  };
 }
 
 function drawImage(

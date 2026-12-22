@@ -194,7 +194,8 @@ unit banners, the commanders' standards and the legend; without one a side flies
 its `color`. Available: `athens`, `persia`, `greek-lambda`, `macedon`, `carthage`, `rome`, `wessex`,
 `normandy`, `seljuk`, `timurid`, `byzantine-labarum`, `palaiologan`, `england-royal`, `france-ancient`,
 `ottoman`, `burgundy-cross`, `france-tricolor`, `union-flag`, `entente`, `german-imperial`, `allies`, `allies-pacific`, `japan`, `soviet`, `german-cross`. Pre-modern "flags" are the
-standards or emblems the sources associate with the army; add a sprite there to add a flag.
+standards or emblems the sources associate with the army; add a sprite there to add a flag. The flag also dresses the side's soldiers: give a new one a
+wardrobe in `webview-ui/src/office/sprites/warriorLooks.ts`.
 
 ### Unit types
 

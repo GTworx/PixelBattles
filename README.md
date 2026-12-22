@@ -35,7 +35,7 @@ The same app also contains the **agent office** the project grew out of: a pixel
 - **Historical replay** — each battle plays through its recorded phases, and unit strengths and morale follow the historical outcomes
 - **What-if mode** — your first accepted order takes the battle off the record; from then on the combat rules decide
 - **War-room chat** — ask why a flank collapsed, or order the cavalry to charge it; an LLM running on [Ollama](https://ollama.com) turns your words into unit orders
-- **Pixel armies** — infantry, archers, cavalry, chariots, elephants, artillery, ships, tanks and aircraft on terrain maps, with period flags
+- **Pixel armies** — infantry, archers, cavalry, chariots, elephants, artillery, ships, tanks and aircraft on terrain maps, with soldiers dressed for their army and era, and period flags
 - **Sound and effects** — bugles, drums, hooves, volleys, smoke and fire that match the era, all synthesized in the browser
 - **Battle wiki** — linked pages on the battles, their commanders, and the tactics and weapons involved
 - **Works on phones** — swipe between the map and the war room, or turn the phone sideways for a full-screen battle
